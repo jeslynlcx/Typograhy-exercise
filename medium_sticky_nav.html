@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sticky Navigation Exercise</title>
+    <style>
+        header{
+            background-color: rgb(66, 66, 103);
+            height: 80px;
+            color: white;
+            text-align: center;
+            align-content: center;
+        }
+        nav{
+            position: sticky;
+            top: 0;
+        }
+        nav ul{
+            display: flex;
+            flex-direction: row;
+            padding: 0;
+            margin: 0;
+            background-color: rgb(143, 143, 223);
+            height: 40px;
+            justify-content: space-evenly;
+            align-items: center;
+        } 
+        footer{
+            background-color: rgb(66, 66, 103);
+            height: 80px;
+            text-align: center;
+            align-content: center;
+            color: white;
+        }
+        #section1{
+            min-height: 100vh;
+            background-color: rgba(255, 228, 196, 0.619);
+            align-content: center;
+            text-align: center;
+        }
+        #section2{
+            min-height: 100vh;
+            background-color: rgba(213, 235, 143, 0.619);
+            align-content: center;
+            text-align: center;
+        }
+        #section3{
+            min-height: 100vh;
+            background-color: rgba(163, 244, 191, 0.619);
+            align-content: center;
+            text-align: center;
+        }
+        li:hover{
+            -ms-transform: scale(2);
+            -webkit-transform: scale(2);
+            transform: scale(1.7);
+        }
+        hr{
+            width: 93%;
+        }
+        ul{
+            list-style: none;
+        }
+        .sticky-nav ul li a{
+            color: white;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Website Title</h1>
+    </header>
+    
+    <nav class="sticky-nav">
+        <ul>
+            <li><a href="#section1">Section 1</a></li>
+            <li><a href="#section2">Section 2</a></li>
+            <li><a href="#section3">Section 3</a></li>
+        </ul>
+    </nav>
+    
+    <section id="section1" class="content-section">
+        <h2>Section 1</h2>
+        <hr>
+        <p>Content for section 1...</p>
+    </section>
+    
+    <section id="section2" class="content-section">
+        <h2>Section 2</h2>
+        <hr>
+        <p>Content for section 2...</p>
+    </section>
+    
+    <section id="section3" class="content-section">
+        <h2>Section 3</h2>
+        <hr>
+        <p>Content for section 3...</p>
+    </section>
+    
+    <footer>
+        <p>Footer content</p>
+    </footer>
+</body>
+</html>
